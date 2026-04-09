@@ -1,0 +1,6 @@
+{
+  "Name": "Business_Expense_Tracker",
+  "ProjectType": "Process",
+  "Description": "Blank Process",
+  "MainFile": "Main.xaml"
+}

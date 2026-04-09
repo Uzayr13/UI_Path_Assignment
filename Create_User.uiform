@@ -1,0 +1,54 @@
+﻿{
+  "Metadata": {
+    "Id": "d6784348-64d0-4311-b968-2a2b47b872d7",
+    "Kind": "FormIo"
+  },
+  "DesignProperties": {
+    "Title": "Create_User",
+    "Theme": "Default",
+    "ShowInTaskbar": true,
+    "ShowMargin": true,
+    "CustomStyle": ""
+  },
+  "Data": {
+    "components": [
+      {
+        "label": "Name",
+        "tableView": true,
+        "key": "name",
+        "type": "textfield",
+        "input": true
+      },
+      {
+        "label": "Department",
+        "tableView": true,
+        "key": "department",
+        "type": "textfield",
+        "input": true
+      },
+      {
+        "label": "Email",
+        "tableView": true,
+        "key": "email",
+        "type": "textfield",
+        "input": true
+      },
+      {
+        "label": "Cost Center",
+        "tableView": true,
+        "key": "costCenter",
+        "type": "textfield",
+        "input": true
+      },
+      {
+        "label": "Submit",
+        "action": "event",
+        "showValidations": false,
+        "tableView": false,
+        "key": "submit",
+        "type": "button",
+        "input": true
+      }
+    ]
+  }
+}

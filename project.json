@@ -1,0 +1,86 @@
+{
+  "name": "Business_Expense_Tracker",
+  "projectId": "daf51fa4-ad4f-4faa-b3b4-159053974bf5",
+  "description": "Blank Process",
+  "main": "Main.xaml",
+  "dependencies": {
+    "UiPath.Excel.Activities": "3.4.1",
+    "UiPath.Form.Activities": "25.10.1",
+    "UiPath.IntegrationService.Activities": "[1.24.0]",
+    "UiPath.System.Activities": "[26.2.3]",
+    "UiPath.UIAutomation.Activities": "[26.1.0-preview]",
+    "UiPath.UIAutomation.Activities.Design.RecoveryPanel": "[24.12.5-preview]"
+  },
+  "webServices": [],
+  "entitiesStores": [],
+  "schemaVersion": "4.0",
+  "studioVersion": "26.0.189.0",
+  "projectVersion": "1.0.0",
+  "runtimeOptions": {
+    "autoDispose": false,
+    "netFrameworkLazyLoading": false,
+    "isPausable": true,
+    "isAttended": false,
+    "requiresUserInteraction": true,
+    "supportsPersistence": false,
+    "workflowSerialization": "NewtonsoftJson",
+    "excludedLoggedData": [
+      "Private:*",
+      "*password*"
+    ],
+    "executionType": "Workflow",
+    "readyForPiP": false,
+    "startsInPiP": false,
+    "mustRestoreAllDependencies": true,
+    "pipType": "ChildSession"
+  },
+  "designOptions": {
+    "projectProfile": "Developement",
+    "outputType": "Process",
+    "libraryOptions": {
+      "privateWorkflows": []
+    },
+    "processOptions": {
+      "ignoredFiles": []
+    },
+    "fileInfoCollection": [],
+    "saveToCloud": false
+  },
+  "expressionLanguage": "VisualBasic",
+  "entryPoints": [
+    {
+      "filePath": "Main.xaml",
+      "uniqueId": "9fef30e8-97e9-475d-aa21-29279fb1247b",
+      "input": [],
+      "output": []
+    },
+    {
+      "filePath": "CreateUser.xaml",
+      "uniqueId": "c89765d5-0b79-42e2-b23c-fbfcbf28a583",
+      "input": [],
+      "output": []
+    },
+    {
+      "filePath": "CreateJourney.xaml",
+      "uniqueId": "e6021378-a1f4-4c9c-8ba0-09f2bfdafbb8",
+      "input": [],
+      "output": []
+    },
+    {
+      "filePath": "TestRunner.xaml",
+      "uniqueId": "3e8bea20-ee27-4c73-9d81-81d077a20a27",
+      "input": [],
+      "output": []
+    },
+    {
+      "filePath": "CreateUser_temp.xaml",
+      "uniqueId": "ebdbca5c-8353-43c0-a97f-f6c2ecf3b7a4",
+      "input": [],
+      "output": []
+    }
+  ],
+  "isTemplate": false,
+  "templateProjectData": {},
+  "publishData": {},
+  "targetFramework": "Windows"
+}

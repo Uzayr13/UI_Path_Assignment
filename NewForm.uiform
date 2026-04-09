@@ -1,0 +1,43 @@
+﻿{
+  "Metadata": {
+    "Id": "847baa88-e73e-4621-9a2e-bd166259b261",
+    "Kind": "FormIo"
+  },
+  "DesignProperties": {
+    "Title": "NewForm",
+    "Theme": "Default",
+    "ShowInTaskbar": true,
+    "ShowMargin": true,
+    "CustomStyle": ""
+  },
+  "Data": {
+    "components": [
+      {
+        "label": "Create New User",
+        "action": "event",
+        "showValidations": false,
+        "tableView": false,
+        "key": "createNewUser",
+        "type": "button",
+        "input": true
+      },
+      {
+        "label": "Create New Journey",
+        "action": "event",
+        "showValidations": false,
+        "tableView": false,
+        "key": "createNewJourney",
+        "type": "button",
+        "input": true
+      },
+      {
+        "type": "button",
+        "label": "Submit",
+        "key": "submit",
+        "disableOnInvalid": true,
+        "input": true,
+        "tableView": false
+      }
+    ]
+  }
+}
